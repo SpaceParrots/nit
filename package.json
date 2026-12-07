@@ -30,7 +30,7 @@
   "bugs": {
     "url": "https://github.com/SpaceParrots/nit/issues"
   },
-  "homepage": "https://github.com/SpaceParrots/nit#readme",
+  "homepage": "https://spaceparrots.de/en/tools/nit",
   "author": "Kevin Mattutat <kevin.mattutat@spaceparrots.de>",
   "scripts": {
     "build": "tsc -p tsconfig.json && node -e \"const f=require('node:fs');f.cpSync('src/overlay/overlay.css','dist/overlay/overlay.css');f.cpSync('src/panel/panel.css','dist/panel/panel.css')\"",

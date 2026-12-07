@@ -12,6 +12,8 @@ You are browsing your product and spot the little things: a badge in the wrong c
 
 The name comes from code-review culture, where reviewers prefix minor comments with `nit:`.
 
+Built and maintained by [SpaceParrots](https://spaceparrots.de/en/tools/nit).
+
 <p align="center"><img src="assets/demo.png" alt="nit review panel next to the annotated site" width="900"></p>
 
 ## The loop
